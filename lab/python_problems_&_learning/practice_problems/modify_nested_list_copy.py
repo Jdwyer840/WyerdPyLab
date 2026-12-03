@@ -11,3 +11,26 @@ Example input: original = [[1, 2], [3, 4]]
 
 Expected output: [[1, 2, 99], [3, 4], 100]
 """
+
+from typing import Any
+
+
+def modify_copy(originial_list: list[Any]) -> list[Any]:
+    if not originial_list:
+        return []
+    # note look up but intellisense for python for definitions and crap
+    
+    if len(originial_list) > 0 and isinstance(originial_list[0], list):
+        list_shallow_copy = originial_list.copy()
+        print(list_shallow_copy)
+        list_shallow_copy[0].append(99)
+        list_shallow_copy.append(100)
+        return list_shallow_copy
+
+    return []
+    
+    
+
+
+if __name__ == "__main__":
+    print(modify_copy([[1, 2], [3, 4]]))
