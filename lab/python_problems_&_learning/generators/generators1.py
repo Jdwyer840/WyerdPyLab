@@ -17,7 +17,7 @@ def get_numbers_generator():
     yield 2
     print("")
 
-def get_records():
+def get_records_generator():
     # A generator can produce records individually vs having a list load all at once
     # potentially eating memory with a very large list
     for i in range(10000000):
@@ -27,10 +27,17 @@ def process_record(record: int) -> int:
     # just an example method for the generators lesson
     return record + 1
 
+def save_record(record: int):
+    # just an example function i threw in to make me look less like a lost developer.
+    pass
+
 def execute_process_records():
     # Generators can process one record at a time without loading the entire list.
-    for record in get_records():
-        process_record(record)
+    
+    for record in get_records_generator():
+        save_record(process_record(record))
+
+
     
 
 
