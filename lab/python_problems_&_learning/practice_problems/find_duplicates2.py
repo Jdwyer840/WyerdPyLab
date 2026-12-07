@@ -47,7 +47,7 @@ def count_duplicates(words: List[str]) -> Dict[str, int]:
     
 
 if __name__ == 'main':
-    count_duplicates(["apples", "apples", "banana", "apples", "orange", "pear", "oranges"])
-
+    duplicates_result_dict = count_duplicates(["apples", "apples", "banana", "apples", "orange", "pear", "oranges"])
+    print(duplicates_result_dict)
 
     

@@ -27,7 +27,7 @@ def process_record(record: int) -> int:
     # just an example method for the generators lesson
     return record + 1
 
-def save_record(record: int):
+def save_record(record: int) -> None:
     # just an example function i threw in to make me look less like a lost developer.
     pass
 
