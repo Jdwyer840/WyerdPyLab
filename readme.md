@@ -17,3 +17,8 @@ This is my Python practice / experimentation lab.
   * I WANT TO KEEP MY GITHUB ALIVE AS WELL NO MATTER WHAT JOB I WORK, SO THIS CODE WILL BE PUSHED, HOPEFULLY DAILY!
   
   * "YES WE F****NG CAN!"
+
+
+  Data Annotation Software Engineer Job Prep Learning Plan by Gemini:
+
+  listed in DataAnotation.csv
