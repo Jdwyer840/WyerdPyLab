@@ -1,8 +1,8 @@
 from bs4 import BeautifulSoup
 
-def render_grid_from_html_AI_A(html_str):
+def render_grid_from_html_AI_A(html_str: str):
     soup = BeautifulSoup(html_str, "html.parser")
-    rows = soup.find_all("tr")[1:]
+    rows = soup.find_all("tr")[1:] # type: ignore
     if not rows:
         return
 

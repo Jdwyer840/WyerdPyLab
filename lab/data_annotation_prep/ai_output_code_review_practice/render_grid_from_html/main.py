@@ -6,8 +6,8 @@
     coordinates with a single space ' '. Do not strip trailing spaces from lines. 
     If the table has no data rows, print nothing.
 """
-from ai_output_A import render_grid_from_html_AI_A
-from ai_output_B import render_grid_from_html_AI_B
+from lab.data_annotation_prep.ai_output_code_review_practice.render_grid_from_html.ai_output_A import render_grid_from_html_AI_A
+from lab.data_annotation_prep.ai_output_code_review_practice.render_grid_from_html.ai_output_B import render_grid_from_html_AI_B
 
 
 test_html_str = """
@@ -41,7 +41,7 @@ if __name__ == "__main__":
     render_grid_from_html_AI_A(test_html_str)
     render_grid_from_html_AI_B(test_html_str)
 
-    """My answer: (Failing answer)
+"""My answer: (Failing answer: Missed 1st bug in B, but spotted other bug after researching)
     1) Response A is better
     2) Response B is bound to fail to print out expected output and A is not. Response B incorrectly generates a 2D column with the following code : 
     grid = [[" "] * (max_x + 1)] * (max_y + 1), that will not work for this sake as it actually creates a list of references to the same list object and cause the same line to be printed on each iteration.
