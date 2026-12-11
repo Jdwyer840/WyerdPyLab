@@ -1,0 +1,9 @@
+run
+
+python -m http.server 8000
+
+for a quick server to fuck around with some html and requests
+
+http://localhost:8000/filename.html 
+
+:) neato!
