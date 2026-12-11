@@ -18,6 +18,9 @@ def decode_secret_grid(url: str = "http://localhost:8000/example_table.html") ->
             continue
 
         try:
+            # Gemini told me i messed up using .text vs get_text(strip=True) and ensuring we are leaving a " " for the cords value
+            # and stripping otherwise. Since x and y need to be integers, stripping doesn't matter as the (int) cast will cause a skip
+            # of the malformed value.
             x, y = int(cols[0].get_text(strip=True)), int(cols[2].get_text(strip=True))
             cords_dict[(x, y)] = " " if cols[1].get_text() == " " else cols[1].get_text(strip=True)
 
