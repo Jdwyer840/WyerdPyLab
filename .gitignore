@@ -9,7 +9,7 @@ venv/
 env/
 
 # IDE
-.vscode/
+# .vscode/
 
 # Environment variables / secrets
 .env

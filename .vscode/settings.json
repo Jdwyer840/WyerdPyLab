@@ -1,0 +1,63 @@
+{
+    "editor.tokenColorCustomizations": {
+        "textMateRules": [
+            {
+                "scope": "comment.line.number-sign.python",
+                "settings": {
+                    "foreground": "#1afef3"
+                }
+            },
+            {
+                "scope": "string.quoted.multi.python",
+                "settings": {
+                    "foreground": "#00ff26" // Change this to your desired color for multi-line comments
+                }
+            },
+            {
+                "scope": "string.quoted.docstring.multi.python",
+                "settings": {
+                    "foreground": "#00ff26" // Change this to your desired color for multi-line comments
+                }
+            }
+        ]
+    },
+    "workbench.colorCustomizations": {
+        "[Dracula Theme]": {
+        "editorError.foreground": "#ff0000",
+        "editorWarning.foreground": "#eeff00",
+        "editorInfo.foreground": "#ff00d4",
+        "editorHint.foreground": "#00ff26" // PARKING LOTTED CAUSE WHAT ARE THESE 
+        },
+        "editorError.foreground": "#ff0000",
+        "editorWarning.foreground": "#eeff00",
+        "editorInfo.foreground": "#ff00d4",
+        "editorHint.foreground": "#00ff26" // PARKING LOTTED CAUSE WHAT ARE THESE
+  },
+  "python.analysis.diagnosticSeverityOverrides": {
+    "reportUnusedVariable": "warning",
+    "reportUnusedImport": "warning",
+    "reportUnusedFunction": "warning",
+    "reportUnusedClass": "warning",
+    "reportUnusedCallResult": "warning",
+    "reportDuplicateImport": "warning",
+    "reportUnreachableCode": "warning",
+    "reportDeprecated": "warning",
+    "reportMissingTypeStubs": "warning",
+    "reportUnknownVariableType": "warning",
+    "reportUnknownMemberType": "warning",
+    "reportUnknownArgumentType": "warning",
+    "reportUnknownParameterType": "warning",
+    "reportMissingParameterType": "warning",
+    "reportMissingTypeArgument": "warning",
+
+    // Information
+    "reportUnnecessaryIsInstance": "information",
+    "reportUnnecessaryComparison": "information",
+    "reportUnnecessaryContains": "information",
+    "reportUnnecessaryCast": "information",
+    "reportSelfClsParameterName": "information",
+    "reportImplicitOverride": "information",
+    "reportInvalidTypeVarUse": "information",
+    "reportShadowedImports": "information"
+  }
+}
