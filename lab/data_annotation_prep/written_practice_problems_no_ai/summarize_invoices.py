@@ -25,38 +25,30 @@ def summarize_invoices(csv_lines: list[str]) -> list[str]:
             client_name = line_data[1].strip().title()
 
         except ValueError:
-            print("Oh fuuuuuck")
             continue
-
 
         if client_name not in client_to_amount_owed:
             client_to_amount_owed[client_name] = 0
 
         client_to_amount_owed[client_name] += amount
 
+    # Aggregate & Sort: Sum the unpaid amount per normalized client, then sort clients by total unpaid amount descending, breaking ties alphabetically by client name ascending.
 
-    # 4. Aggregate & Sort: Sum the unpaid amount per normalized client, then sort clients by total unpaid amount descending, breaking ties alphabetically by client name ascending.
+    if not client_to_amount_owed:
+        return []
 
-    sorted_unpaid: list[dict] = list(sorted(client_to_amount_owed.items(), key=lambda x: (-x[1], x[0])))
-    print(sorted_unpaid)                                                                                   
-
-    # for k,v in summed_clients.items():
-    #     my_list.append(f"{k}: ${v}")
-        
-            
-
-    # return my_list
-
+    return [f"{k}: {v}" for k, v in dict(sorted(client_to_amount_owed.items(), key=lambda x: (-x[1], x[0]))).items()]                     
+                                                            
 
 if __name__ == "__main__":
-    summarize_invoices([
+    print(summarize_invoices([
     "INV-101, Acme Corp , 250.5 , unpaid",
     "INV-102,Globex,100.00,paid",
     "INV-103,acme corp,49.50,UNPAID",
     "INV-104,Initech,250.50,unpaid",
     "bad-line-missing-fields",
     "INV-105,Globex,75.25,unpaid",
-])
+]))
 
 """
 
